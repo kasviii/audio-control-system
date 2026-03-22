@@ -1,0 +1,6 @@
+hand_landmarker.task
+__pycache__/
+*.pyc
+.env
+*.wav
+*.mp3

@@ -1,0 +1,8 @@
+mediapipe==0.10.33
+opencv-python
+pyaudio
+numpy
+scipy
+librosa
+mido
+python-rtmidi
